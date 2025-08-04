@@ -6,9 +6,8 @@
 
 int main(int argc, char **argv)
 {
-    // if (argc < INPUT_FILE)
-    //     exit(EXIT_FAILURE);
-    // char *program = "C:/Users/uaer/Documents/dev/lcg/training/test/valid_file.txt";
+    if (argc < INPUT_FILE)
+        exit(EXIT_FAILURE);
     char *program = argv[1];
     FILE *file;
     if ((file = fopen(program, "r")) == NULL)
