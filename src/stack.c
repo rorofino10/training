@@ -48,3 +48,11 @@ void StackInit(Stack *stack)
 {
     stack->head = NULL;
 }
+
+void StackUnload(Stack *stack)
+{
+    while (!empty(stack))
+    {
+        pop_stack(stack);
+    }
+}

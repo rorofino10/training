@@ -21,5 +21,6 @@ void print_stack(Stack *stack);
 int empty(Stack *stack);
 int size(Stack *stack);
 void StackInit(Stack *stack);
+void StackUnload(Stack *stack);
 
 #endif

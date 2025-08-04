@@ -1,5 +1,5 @@
 CC = gcc
-CFLAGS = -pedantic -g
+CFLAGS = -g
 CODEDIRS = src
 
 
